@@ -24,4 +24,11 @@
         tools:layout_editor_absoluteX="112dp"
         tools:layout_editor_absoluteY="192dp" />
 
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="182dp"
+        tools:layout_editor_absoluteY="507dp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
