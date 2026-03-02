@@ -29,4 +29,11 @@
         tools:layout_editor_absoluteX="176dp"
         tools:layout_editor_absoluteY="508dp" />
 
+    <TextureView
+        android:id="@+id/textureView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="146dp"
+        tools:layout_editor_absoluteY="530dp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
